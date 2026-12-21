@@ -189,3 +189,7 @@ img { max-width: 100%; display: block; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .reveal { opacity: 1; transform: none; }
 }
+
+/* logo image */
+.logo img { height: 34px; width: auto; transition: transform .25s; }
+.logo:hover img { transform: scale(1.08) rotate(-3deg); }
