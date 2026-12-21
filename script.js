@@ -48,3 +48,18 @@ const io = new IntersectionObserver(
 document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
 
 document.getElementById("year").textContent = new Date().getFullYear();
+
+// Splash: logo animation, once per visit; click to skip
+const splash = document.getElementById("splash");
+if (splash && !document.documentElement.classList.contains("no-splash")) {
+  document.body.style.overflow = "hidden";
+  const close = () => {
+    if (splash.classList.contains("hide")) return;
+    splash.classList.add("hide");
+    document.body.style.overflow = "";
+    sessionStorage.setItem("splashSeen", "1");
+    setTimeout(() => splash.remove(), 700);
+  };
+  splash.addEventListener("click", close);
+  setTimeout(close, reduce ? 900 : 4000);
+}
