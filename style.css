@@ -197,31 +197,26 @@ img { max-width: 100%; display: block; }
 /* ---------- splash (logo animation) ---------- */
 .splash {
   position: fixed; inset: 0; z-index: 1000;
-  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 22px;
+  display: flex; align-items: center; justify-content: center;
   background: radial-gradient(circle at 30% 20%, #2a1650 0%, var(--bg) 60%);
   cursor: pointer;
-  transition: opacity .8s cubic-bezier(.4,0,.2,1), transform .8s cubic-bezier(.4,0,.2,1), visibility .8s;
 }
-.splash.hide { opacity: 0; transform: scale(1.06); visibility: hidden; }
 .no-splash .splash { display: none; }
 
 .splash-icon {
   width: min(240px, 55vw); overflow: visible;
-  animation: s-pop 2.6s cubic-bezier(.34,1.56,.64,1) both;
-  will-change: transform;
+  animation: s-pop 2.4s cubic-bezier(.34,1.56,.64,1) both;
+  will-change: transform, opacity;
 }
 .splash-icon path { stroke-width: 4; stroke-linejoin: round; stroke-dasharray: 1; stroke-dashoffset: 1; fill-opacity: 0; }
 .splash-icon .s-pink { animation: s-draw 1.3s cubic-bezier(.65,0,.35,1) .15s forwards, s-fill .8s ease-out 1.25s forwards; }
 .splash-icon .s-base { animation: s-draw 1.3s cubic-bezier(.65,0,.35,1) .55s forwards, s-fill .8s ease-out 1.45s forwards; }
 .splash-icon .s-shade { stroke: none; animation: s-fill .8s ease-out 1.55s forwards; }
 
-.splash-text { width: min(300px, 62vw); overflow: visible; }
-.sp-ltr {
-  opacity: 0; transform: translateY(70%); transform-box: fill-box;
-  animation: s-letter .7s cubic-bezier(.34,1.56,.64,1) calc(1.9s + var(--i) * .11s) forwards;
-}
-.splash-text, .splash-icon { filter: drop-shadow(0 0 0 rgba(139,61,255,0)); }
-.splash-text { animation: s-glow 1.2s ease-out 2.6s forwards; }
+/* exit: fly into the logo */
+.splash.hide { animation: s-bg-out .5s ease-in .4s forwards; pointer-events: none; }
+.splash.hide .splash-icon { transform-origin: 52% 58%; animation: s-zoom .9s cubic-bezier(.7,0,.84,0) forwards; }
+.splash.hide .splash-icon path { fill-opacity: 1; stroke-opacity: 0; stroke-dashoffset: 0; animation: none; }
 
 @keyframes s-draw { to { stroke-dashoffset: 0; } }
 @keyframes s-fill { to { fill-opacity: 1; stroke-opacity: 0; } }
@@ -229,16 +224,18 @@ img { max-width: 100%; display: block; }
   0% { transform: scale(.82); opacity: 0; }
   12% { opacity: 1; }
   60% { transform: scale(.94); }
-  75% { transform: scale(1.04); }
+  78% { transform: scale(1.04); }
   100% { transform: scale(1); opacity: 1; }
 }
-@keyframes s-letter { to { opacity: 1; transform: none; } }
-@keyframes s-glow {
-  50% { filter: drop-shadow(0 0 18px rgba(255,107,149,.55)); }
-  100% { filter: drop-shadow(0 0 0 rgba(139,61,255,0)); }
+@keyframes s-zoom {
+  0% { transform: scale(1); opacity: 1; }
+  70% { opacity: 1; }
+  100% { transform: scale(14); opacity: 0; }
 }
+@keyframes s-bg-out { to { opacity: 0; visibility: hidden; } }
 
 @media (prefers-reduced-motion: reduce) {
   .splash-icon path { stroke-dashoffset: 0; fill-opacity: 1; stroke-opacity: 0; }
-  .sp-ltr { opacity: 1; transform: none; }
+  .splash.hide .splash-icon { animation: none; }
+  .splash.hide { animation-duration: .3s; }
 }

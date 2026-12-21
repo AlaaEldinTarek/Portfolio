@@ -58,8 +58,8 @@ if (splash && !document.documentElement.classList.contains("no-splash")) {
     splash.classList.add("hide");
     document.body.style.overflow = "";
     sessionStorage.setItem("splashSeen", "1");
-    setTimeout(() => splash.remove(), 700);
+    setTimeout(() => splash.remove(), 1100);
   };
   splash.addEventListener("click", close);
-  setTimeout(close, reduce ? 900 : 4100);
+  setTimeout(close, reduce ? 900 : 2700);
 }
