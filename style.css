@@ -197,26 +197,48 @@ img { max-width: 100%; display: block; }
 /* ---------- splash (logo animation) ---------- */
 .splash {
   position: fixed; inset: 0; z-index: 1000;
-  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 26px;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 22px;
   background: radial-gradient(circle at 30% 20%, #2a1650 0%, var(--bg) 60%);
   cursor: pointer;
-  transition: opacity .6s ease, visibility .6s;
+  transition: opacity .8s cubic-bezier(.4,0,.2,1), transform .8s cubic-bezier(.4,0,.2,1), visibility .8s;
 }
-.splash.hide { opacity: 0; visibility: hidden; }
+.splash.hide { opacity: 0; transform: scale(1.06); visibility: hidden; }
 .no-splash .splash { display: none; }
-.splash-icon { width: min(240px, 55vw); overflow: visible; }
-.splash-text { width: min(300px, 62vw); clip-path: inset(0 100% 0 0); animation: s-type 1s steps(5) 1.9s forwards; }
 
-.splash-icon path { stroke-width: 4; stroke-dasharray: 1; stroke-dashoffset: 1; fill-opacity: 0; }
-.splash-icon .s-pink { animation: s-draw 1s ease-in-out .1s forwards, s-fill .5s ease 1.4s forwards; }
-.splash-icon .s-base { animation: s-draw 1s ease-in-out .6s forwards, s-fill .5s ease 1.4s forwards; }
-.splash-icon .s-shade { stroke: none; animation: s-fill .5s ease 1.5s forwards; }
+.splash-icon {
+  width: min(240px, 55vw); overflow: visible;
+  animation: s-pop 2.6s cubic-bezier(.34,1.56,.64,1) both;
+  will-change: transform;
+}
+.splash-icon path { stroke-width: 4; stroke-linejoin: round; stroke-dasharray: 1; stroke-dashoffset: 1; fill-opacity: 0; }
+.splash-icon .s-pink { animation: s-draw 1.3s cubic-bezier(.65,0,.35,1) .15s forwards, s-fill .8s ease-out 1.25s forwards; }
+.splash-icon .s-base { animation: s-draw 1.3s cubic-bezier(.65,0,.35,1) .55s forwards, s-fill .8s ease-out 1.45s forwards; }
+.splash-icon .s-shade { stroke: none; animation: s-fill .8s ease-out 1.55s forwards; }
+
+.splash-text { width: min(300px, 62vw); overflow: visible; }
+.sp-ltr {
+  opacity: 0; transform: translateY(70%); transform-box: fill-box;
+  animation: s-letter .7s cubic-bezier(.34,1.56,.64,1) calc(1.9s + var(--i) * .11s) forwards;
+}
+.splash-text, .splash-icon { filter: drop-shadow(0 0 0 rgba(139,61,255,0)); }
+.splash-text { animation: s-glow 1.2s ease-out 2.6s forwards; }
 
 @keyframes s-draw { to { stroke-dashoffset: 0; } }
 @keyframes s-fill { to { fill-opacity: 1; stroke-opacity: 0; } }
-@keyframes s-type { to { clip-path: inset(0 0 0 0); } }
+@keyframes s-pop {
+  0% { transform: scale(.82); opacity: 0; }
+  12% { opacity: 1; }
+  60% { transform: scale(.94); }
+  75% { transform: scale(1.04); }
+  100% { transform: scale(1); opacity: 1; }
+}
+@keyframes s-letter { to { opacity: 1; transform: none; } }
+@keyframes s-glow {
+  50% { filter: drop-shadow(0 0 18px rgba(255,107,149,.55)); }
+  100% { filter: drop-shadow(0 0 0 rgba(139,61,255,0)); }
+}
 
 @media (prefers-reduced-motion: reduce) {
   .splash-icon path { stroke-dashoffset: 0; fill-opacity: 1; stroke-opacity: 0; }
-  .splash-text { clip-path: none; }
+  .sp-ltr { opacity: 1; transform: none; }
 }

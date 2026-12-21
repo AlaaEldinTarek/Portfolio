@@ -61,5 +61,5 @@ if (splash && !document.documentElement.classList.contains("no-splash")) {
     setTimeout(() => splash.remove(), 700);
   };
   splash.addEventListener("click", close);
-  setTimeout(close, reduce ? 900 : 4000);
+  setTimeout(close, reduce ? 900 : 4100);
 }
