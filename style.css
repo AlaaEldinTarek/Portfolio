@@ -239,3 +239,5 @@ img { max-width: 100%; display: block; }
   .splash.hide .splash-icon { animation: none; }
   .splash.hide { animation-duration: .3s; }
 }
+.logo picture { display: block; }
+@media (min-width: 721px) { .logo img { height: 32px; } }
