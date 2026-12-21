@@ -1,484 +1,258 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Alaa ELdin | (Front-end) Web Developer</title>
-  <link rel="stylesheet" href="CSS/style.css">
-  <link rel="stylesheet" href="CSS/skins/color-1.css">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.1.1/css/all.min.css">
-  <!-- ### style-switcher ###-->
-  <link rel="stylesheet" href="CSS/skins/color-1.css" class="alternate-style" title="color-1" disabled>
-  <link rel="stylesheet" href="CSS/skins/color-2.css" class="alternate-style" title="color-2" disabled>
-  <link rel="stylesheet" href="CSS/skins/color-3.css" class="alternate-style" title="color-3" disabled>
-  <link rel="stylesheet" href="CSS/skins/color-4.css" class="alternate-style" title="color-4" disabled>
-  <link rel="stylesheet" href="CSS/skins/color-5.css" class="alternate-style" title="color-5" disabled>
-  <link rel="stylesheet" href="CSS/style-switcher.css">
-
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alaa Eldin Tarek | Mobile, Web & Automation Developer</title>
+  <meta name="description" content="Alaa Eldin Tarek - Flutter, web and .NET developer from Egypt. Builder of Aura, Basar AI and Smart-CNC." />
+  <meta property="og:title" content="Alaa Eldin Tarek | Developer" />
+  <meta property="og:description" content="Mobile apps, AI web apps, desktop tools and CNC automation." />
+  <meta property="og:image" content="https://avatars.githubusercontent.com/u/101481833?v=4" />
+  <meta name="theme-color" content="#0d0b1a" />
+  <link rel="icon" href="https://avatars.githubusercontent.com/u/101481833?s=64&v=4" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Fira+Code:wght@500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
 </head>
+<body>
 
-<body class="dark">
-  <!-- ### Main Container Start ###-->
-  <div class="main-container">
-    <!-- ### Aside Start ###-->
-    <div class="nav-toggle">
-      <!-- <span></span> -->
-      <div class="logo">
-        <a href="#home"><span>Alaa</span>Eldin</a>
+  <header class="nav" id="nav">
+    <div class="container nav-inner">
+      <a href="#top" class="logo">AE<span>.</span></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="links" id="links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact" class="btn btn-small">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="glow glow-1"></div>
+      <div class="glow glow-2"></div>
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="hello mono">Hi, my name is</p>
+          <h1>Alaa Eldin Tarek</h1>
+          <h2 class="role">I build <span class="typed" id="typed">mobile apps</span><span class="caret">|</span></h2>
+          <p class="lead">
+            Developer from Egypt 🇪🇬. I started on the front-end with React &amp; Next.js and now build
+            whatever a real problem needs: Flutter apps, AI web apps, C#/.NET desktop tools and
+            Python automation running in a real CNC workshop.
+          </p>
+          <div class="cta">
+            <a href="#projects" class="btn">See my work</a>
+            <a href="https://drive.google.com/file/d/1__GnaOkUzcg1MM14VuRd5aOftucIA6fA/view?usp=sharing" target="_blank" rel="noopener" class="btn btn-ghost">Download CV</a>
+          </div>
+          <div class="socials">
+            <a href="https://github.com/AlaaEldinTarek" target="_blank" rel="noopener">GitHub</a>
+            <a href="https://www.linkedin.com/in/alaa-eldin-tarek/" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://www.youtube.com/@al-coder" target="_blank" rel="noopener">YouTube</a>
+            <a href="https://al-coder.com" target="_blank" rel="noopener">al-coder.com</a>
+          </div>
+        </div>
+        <div class="hero-photo">
+          <div class="ring">
+            <img src="https://avatars.githubusercontent.com/u/101481833?s=460&v=4" alt="Alaa Eldin Tarek" width="300" height="300" />
+          </div>
+        </div>
       </div>
-      <ul class="nav-too">
-        <li class="hovered"><a href="#home" class="active"><i class="fa fa-home"></i>Home</a></li>
-        <li><a href="#about"><i class="fa fa-user"></i>About</a></li>
-        <li><a href="#services"><i class="fa fa-list"></i>Services</a></li>
-        <li><a href="#portfolio"><i class="fa fa-briefcase"></i>Portfolio</a></li>
-        <li><a href="#contact"><i class="fa fa-comment"></i>Contact</a></li>
-      </ul>
-    </div>
-    <div class="aside" id="aside">
-      <div class="logo">
-        <a href="#home"><span>Alaa</span>Eldin</a>
+    </section>
+
+    <!-- ABOUT / WHAT I DO -->
+    <section id="about" class="section">
+      <div class="container">
+        <p class="eyebrow mono">01 · About</p>
+        <h2 class="title">What I do</h2>
+        <p class="sub">Software Engineering graduate of the <b>ALX</b> program. I like tools that save people real time and money.</p>
+        <div class="grid grid-4">
+          <article class="card do reveal">
+            <div class="icon">📱</div>
+            <h3>Mobile apps</h3>
+            <p>Cross-platform Flutter apps with Firebase, offline storage and Arabic / English support.</p>
+          </article>
+          <article class="card do reveal">
+            <div class="icon">🌐</div>
+            <h3>Web &amp; AI apps</h3>
+            <p>Next.js and React front-ends with FastAPI, Supabase and AI image generation.</p>
+          </article>
+          <article class="card do reveal">
+            <div class="icon">🖥️</div>
+            <h3>Desktop tools</h3>
+            <p>C# / .NET 8 Windows apps with custom UI, networking and installers.</p>
+          </article>
+          <article class="card do reveal">
+            <div class="icon">⚙️</div>
+            <h3>Automation</h3>
+            <p>Python + AutoCAD tools that turn drawings into CNC cutting files for a wood workshop.</p>
+          </article>
+        </div>
       </div>
-      <ul class="nav">
-        <li class="hovered"><a href="#home" class="active"><i class="fa fa-home"></i>Home</a></li>
-        <li><a href="#about"><i class="fa fa-user"></i>About</a></li>
-        <li><a href="#services"><i class="fa fa-list"></i>Services</a></li>
-        <li><a href="#portfolio"><i class="fa fa-briefcase"></i>Portfolio</a></li>
-        <li><a href="#contact"><i class="fa fa-comment"></i>Contact</a></li>
-      </ul>
-    </div>
-    <!-- ### Aside End ###-->
-    <!-- ### Main Content Start ###-->
-    <div class="main-content">
-      <!-- ### Home Section Start ###-->
-      <section class="home active section " id="home">
-        <div class="container">
-          <div class="row">
-            <div class="home-info padd-15">
-              <h3 class="hello">Hello, My name is <span class="name">Alaa Eldin</span></h3>
-              <h3 class="my-profession">I' m a <span id="typing"></span></h3>
-              <!-- <p>front end developer with experience building responsive web design in the financial industry.
-                Proficient with CSS and JS Frameworks, with extensive knowledge of UX and user psychology, and many more
-                ...</p> -->
-              <a href="https://www.mediafire.com/file/5xgottsdmru46do/Alaa-CV.pdf/file" class="btn">Download CV</a>
-            </div>
-            <div class="home-img padd-15">
-              <img src="Imgs/1111.png" alt="">
-            </div>
-          </div>
-        </div>
-      </section>
-      <!-- ### Home Section End ###-->
-      <!-- ### About Start ###-->
-      <section class="about section " id="about">
-        <div class="container">
-          <div class="row">
-            <div class="section-title padd-15">
-              <h2>About me</h2>
-            </div>
-          </div>
-          <div class="row">
-            <div class="about-content padd-15">
-              <div class="row">
-                <div class="about-text padd-15">
-                  <h3>I'm Alaa Eldin <span>(Front-end) Web Developer</span></h3>
-                  <p>front end developer with experience building responsive web design in the financial industry.
-                    Proficient with CSS and JS Frameworks, with extensive knowledge of UX and user psychology, and many
-                    more
-                    ...</p>
-                </div>
-              </div>
-              <div class="row">
-                <div class="personal-info  padd-15">
-                  <div class="row">
-                    <div class="info-item  padd-15">
-                      <p>Full Name : <span>Alaa Eldin Tarek Abdo</span></p>
-                    </div>
-                    <div class="info-item  padd-15">
-                      <p>Birthday : <span>8 Feb 1991</span></p>
-                    </div>
-                    <div class="info-item  padd-15">
-                      <p>Email : <span>xoxmadoxox76@gmail.com</span></p>
-                    </div>
-                    <div class="info-item  padd-15">
-                      <p>Phone : <span>+2 0100 270 5 300</span></p>
-                    </div>
-                    <div class="info-item  padd-15">
-                      <p>Address : <span>Egypt</span></p>
-                    </div>
-                    <div class="info-item  padd-15">
-                      <p>Freelance : <span>Available</span></p>
-                    </div>
-                  </div>
-                  <div class="row">
-                    <div class="buttons padd-15">
-                      <a href="#contact" data-section-index="1" class="btn hire-me">Hire me</a>
-                    </div>
-                  </div>
-                </div>
-                <div class="skill  padd-15">
-                  <div class="row">
-                    <div class="skill-item padd-15">
-                      <h5>HTML</h5>
-                      <div class="progress">
-                        <div class="progress-in" style="width: 76%;"></div>
-                        <div class="skill-precent">76%</div>
-                      </div>
-                    </div>
-                    <div class="skill-item padd-15">
-                      <h5>CSS</h5>
-                      <div class="progress">
-                        <div class="progress-in" style="width: 86%;"></div>
-                        <div class="skill-precent">86%</div>
-                      </div>
-                    </div>
-                    <div class="skill-item padd-15">
-                      <h5>JaveScript</h5>
-                      <div class="progress">
-                        <div class="progress-in" style="width: 73%;"></div>
-                        <div class="skill-precent">73%</div>
-                      </div>
+    </section>
 
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div class="row">
-                <div class="education padd-15">
-                  <h3 class="title ">Education</h3>
-                  <div class="row">
-                    <div class="timeline-box padd-15">
-                      <div class="timeline shadow-dark">
-                        <!-- Timeline Item Start -->
-                        <div class="timeline-item">
-                          <div class="circle-dot"></div>
-                          <h3 class="timeline-date">
-                            <i class="fa fa-calendar"></i> 2013-2015
-                          </h3>
-                          <h4 class="timeline-title">Master In Computer</h4>
-                          <p class="timeline-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur
-                            temporibus quis dicta necessitatibus ullam ipsa quibusdam natus at quo recusandae vitae
-                            voluptas officiis, dolorem cum modi. Aspernatur modi soluta quis!</p>
-                        </div>
-                        <div class="timeline-item">
-                          <div class="circle-dot"></div>
-                          <h3 class="timeline-date">
-                            <i class="fa fa-calendar"></i> 2013-2015
-                          </h3>
-                          <h4 class="timeline-title">Master In Computer</h4>
-                          <p class="timeline-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur
-                            temporibus quis dicta necessitatibus ullam ipsa quibusdam natus at quo recusandae vitae
-                            voluptas officiis, dolorem cum modi. Aspernatur modi soluta quis!</p>
-                        </div>
-                        <div class="timeline-item">
-                          <div class="circle-dot"></div>
-                          <h3 class="timeline-date">
-                            <i class="fa fa-calendar"></i> 2013-2015
-                          </h3>
-                          <h4 class="timeline-title">Master In Computer</h4>
-                          <p class="timeline-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur
-                            temporibus quis dicta necessitatibus ullam ipsa quibusdam natus at quo recusandae vitae
-                            voluptas officiis, dolorem cum modi. Aspernatur modi soluta quis!</p>
-                        </div>
-                        <!-- Timeline Item End -->
-                      </div>
-                    </div>
-                  </div>
-                </div>
-                <div class="education padd-15">
-                  <h3 class="title">Experience</h3>
-                  <div class="row">
-                    <div class="timeline-box padd-15">
-                      <div class="timeline shadow-dark">
-                        <!-- Timeline Item Start -->
-                        <div class="timeline-item">
-                          <div class="circle-dot"></div>
-                          <h3 class="timeline-date">
-                            <i class="fa fa-calendar"></i> 2013-2015
-                          </h3>
-                          <h4 class="timeline-title">Master In Computer</h4>
-                          <p class="timeline-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur
-                            temporibus quis dicta necessitatibus ullam ipsa quibusdam natus at quo recusandae vitae
-                            voluptas officiis, dolorem cum modi. Aspernatur modi soluta quis!</p>
-                        </div>
-                        <div class="timeline-item">
-                          <div class="circle-dot"></div>
-                          <h3 class="timeline-date">
-                            <i class="fa fa-calendar"></i> 2013-2015
-                          </h3>
-                          <h4 class="timeline-title">Master In Computer</h4>
-                          <p class="timeline-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur
-                            temporibus quis dicta necessitatibus ullam ipsa quibusdam natus at quo recusandae vitae
-                            voluptas officiis, dolorem cum modi. Aspernatur modi soluta quis!</p>
-                        </div>
-                        <div class="timeline-item">
-                          <div class="circle-dot"></div>
-                          <h3 class="timeline-date">
-                            <i class="fa fa-calendar"></i> 2013-2015
-                          </h3>
-                          <h4 class="timeline-title">Master In Computer</h4>
-                          <p class="timeline-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Pariatur
-                            temporibus quis dicta necessitatibus ullam ipsa quibusdam natus at quo recusandae vitae
-                            voluptas officiis, dolorem cum modi. Aspernatur modi soluta quis!</p>
-                        </div>
-                        <!-- Timeline Item End -->
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-      <!-- ### About End ###-->
-      <!-- ### Services Section Start ###-->
-      <section class="service section " id="services">
-        <div class="container">
-          <div class="row">
-            <div class="section-title padd-15">
-              <h2>Services</h2>
-            </div>
-          </div>
-          <div class="row">
-            <!-- Services Item Start -->
-            <div class="service-item padd-15">
-              <div class="service-item-inner">
-                <div class="icon">
-                  <i class="fa fa-mobile-alt"></i>
-                </div>
-                <h4>Web Design</h4>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Id culpa doloremque .
-                </p>
-              </div>
-            </div>
-            <!-- Services Item End -->
-            <!-- Services Item Start -->
-            <div class="service-item padd-15 ">
-              <div class="service-item-inner">
-                <div class="icon">
-                  <i class="fa fa-laptop-code"></i>
-                </div>
-                <h4>Web Design</h4>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Id culpa doloremque .
-                </p>
-              </div>
-            </div>
-            <!-- Services Item End -->
-            <!-- Services Item Start -->
-            <div class="service-item padd-15">
-              <div class="service-item-inner">
-                <div class="icon">
-                  <i class="fa fa-palette"></i>
-                </div>
-                <h4>Web Design</h4>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Id culpa doloremque .
-                </p>
-              </div>
-            </div>
-            <!-- Services Item End -->
-            <!-- Services Item Start -->
-            <div class="service-item padd-15">
-              <div class="service-item-inner">
-                <div class="icon">
-                  <i class="fa fa-code"></i>
-                </div>
-                <h4>Web Design</h4>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Id culpa doloremque .
-                </p>
-              </div>
-            </div>
-            <!-- Services Item End -->
-            <!-- Services Item Start -->
-            <div class="service-item padd-15">
-              <div class="service-item-inner">
-                <div class="icon">
-                  <i class="fa fa-search"></i>
-                </div>
-                <h4>Web Design</h4>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Id culpa doloremque .
-                </p>
-              </div>
-            </div>
-            <!-- Services Item End -->
-            <!-- Services Item Start -->
-            <div class="service-item padd-15">
-              <div class="service-item-inner">
-                <div class="icon">
-                  <i class="fa fa-bullhorn"></i>
-                </div>
-                <h4>Web Design</h4>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Id culpa doloremque .
-                </p>
-              </div>
-            </div>
-            <!-- Services Item End -->
-          </div>
-        </div>
-      </section>
-      <!-- ### Services Section End ###-->
-      <!-- ### Portfolio Section Start ###-->
-      <section class="portfolio section " id="portfolio">
-        <div class="container">
-          <div class="row">
-            <div class="section-title padd-15">
-              <h2>Portfolio</h2>
-            </div>
-          </div>
-          <div class="row">
-            <div class="portfolio-heading padd-15">
-              <h2>My Last Project :</h2>
-            </div>
-          </div>
-          <div class="row">
-            <!-- Portfolio Item Start -->
-            <div class="portfolio-item padd-15">
-              <div class="portfolio-item-inner ">
-                <div class="portfolio-img">
-                  <img src="Imgs/p1.jpg" alt="">
-                </div>
-              </div>
-            </div>
-            <div class="portfolio-item padd-15">
-              <div class="portfolio-item-inner ">
-                <div class="portfolio-img">
-                  <img src="Imgs/p2.png" alt="">
-                </div>
-              </div>
-            </div>
-            <div class="portfolio-item padd-15">
-              <div class="portfolio-item-inner ">
-                <div class="portfolio-img">
-                  <img src="Imgs/p3.png" alt="">
-                </div>
-              </div>
-            </div>
-            <div class="portfolio-item padd-15">
-              <div class="portfolio-item-inner ">
-                <div class="portfolio-img">
-                  <img src="Imgs/p4.jpg" alt="">
-                </div>
-              </div>
-            </div>
-            <div class="portfolio-item padd-15">
-              <div class="portfolio-item-inner ">
-                <div class="portfolio-img">
-                  <img src="Imgs/p5.jpg" alt="">
-                </div>
-              </div>
-            </div>
-            <div class="portfolio-item padd-15">
-              <div class="portfolio-item-inner ">
-                <div class="portfolio-img">
-                  <img src="Imgs/p6.jpg" alt="">
-                </div>
-              </div>
-            </div>
-            <!-- Portfolio Item End -->
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <div class="container">
+        <p class="eyebrow mono">02 · Projects</p>
+        <h2 class="title">Highlighted work</h2>
 
-          </div>
-        </div>
-      </section>
-      <!-- ### Portfolio Section End ###-->
-      <!-- ### Contact Section Start ###-->
-      <section class="contact section" id="contact">
-        <div class="container">
-          <div class="row">
-            <div class="section-title padd-15">
-              <h2>Contact Me</h2>
-            </div>
-          </div>
-          <h3 class="contact-title">Have any Questions ?</h3>
-          <h4 class="contact-sub-title">I'M AT YOUR SERVICES</h4>
-          <div class="row">
-            <!-- Contact Item Start -->
-            <div class="contact-info-item padd-15">
-              <div class="icon"><i class="fa fa-phone"></i></div>
-              <h4>Call Us On</h4>
-              <p>+2 0100 270 5 300</p>
-            </div>
-            <div class="contact-info-item padd-15">
-              <div class="icon"><i class="fa fa-map-marker-alt"></i></div>
-              <h4>Office</h4>
-              <p>EGYPT</p>
-            </div>
-            <div class="contact-info-item padd-15">
-              <div class="icon"><i class="fa fa-envelope"></i></div>
-              <h4>Email</h4>
-              <p>xoxmadoxox76@gmail.com</p>
-            </div>
-            <!-- Contact Item End -->
-          </div>
-          <h3 class="contact-title padd-15">SEND ME AN Email</h3>
-          <h4 class="contact-sub-title padd-15">I'M VERRY RESPONSIVE TO MESSAGES</h4>
-          <!-- Contact Form -->
-          <div class="row">
-            <div class="contact-form padd-15">
-              <div class="row">
-                <div class="form-item col-6 padd-15">
-                  <div class="form-group">
-                    <input type="text" class="form-control" placeholder="Name">
-                  </div>
-                </div>
-                <div class="form-item col-6 padd-15">
-                  <div class="form-group">
-                    <input type="email" class="form-control" placeholder="Email">
-                  </div>
-                </div>
-              </div>
-              <div class="row">
-                <div class="form-item col-12 padd-15">
-                  <div class="form-group">
-                    <input type="text" class="form-control" placeholder="Subject">
-                  </div>
-                </div>
-              </div>
-              <div class="row">
-                <div class="form-item col-12 padd-15">
-                  <div class="form-group">
-                    <textarea name="" class="form-control" id="" placeholder="Message"></textarea>
-                  </div>
-                </div>
-              </div>
-              <div class="row">
-                <div class="form-item col-12 padd-15">
-                  <button type="submit" class="btn">Send Message</button>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-      <!-- ### Contact Section End ###-->
-    </div>
-    <!-- ### Main Content End ###-->
-  </div>
-  <!-- ### Main Container End ### -->
-  <!-- ### Style Switcher Start ### -->
-  <div class="style-switcher">
-    <div class="style-switcher-toggler s-icon">
-      <i class="fas fa-cog fa-spin"></i>
-    </div>
-    <h4>Theme Colors</h4>
-    <div class="colors">
-      <span class="color-1" onclick="setActiveStyle('color-1')"></span>
-      <span class="color-2" onclick="setActiveStyle('color-2')"></span>
-      <span class="color-3" onclick="setActiveStyle('color-3')"></span>
-      <span class="color-4" onclick="setActiveStyle('color-4')"></span>
-      <span class="color-5" onclick="setActiveStyle('color-5')"></span>
-    </div>
-    <div class="day-night  s-icon">
-      <i class="fas "></i>
-    </div>
-  </div>
+        <div class="projects">
 
-  <!-- ### Style Switcher End ### -->
-  <!-- JS File -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.0.12/typed.min.js"
-    referrerpolicy="no-referrer"></script>
-  <script src="JS/script.js"></script>
-  <script src="JS/style-switcher.js"></script>
+          <article class="project reveal">
+            <div class="p-head">
+              <span class="p-emoji">✨</span>
+              <div>
+                <h3>Aura <span class="ar">(هالة)</span></h3>
+                <p class="p-kind">Mobile app</p>
+              </div>
+            </div>
+            <p>A 2-in-1 productivity &amp; spiritual app: task management and a full prayer system in one place.</p>
+            <ul>
+              <li>Tasks with calendar view, reminders, Arabic / English</li>
+              <li>Prayer times with a choice of adhan voices</li>
+              <li>Google sign-in and cloud sync</li>
+            </ul>
+            <div class="tags"><span>Flutter</span><span>Dart</span><span>Riverpod</span><span>Firebase</span></div>
+            <a class="p-link" href="https://github.com/AlaaEldinTarek/Aura" target="_blank" rel="noopener">View repo →</a>
+          </article>
+
+          <article class="project reveal">
+            <div class="p-head">
+              <span class="p-emoji">🎨</span>
+              <div>
+                <h3>Basar AI</h3>
+                <p class="p-kind">AI web app</p>
+              </div>
+            </div>
+            <p>Multi-brand social image generator: on-brand social media images for several brands from one dashboard.</p>
+            <ul>
+              <li>Each brand keeps its own style, colours and assets</li>
+              <li>Clerk auth, Supabase database / storage / vault</li>
+              <li>One-command Docker setup</li>
+            </ul>
+            <div class="tags"><span>Next.js 14</span><span>TypeScript</span><span>FastAPI</span><span>Supabase</span><span>Docker</span></div>
+            <a class="p-link" href="https://github.com/AlaaEldinTarek/basarai" target="_blank" rel="noopener">View repo →</a>
+          </article>
+
+          <article class="project reveal">
+            <div class="p-head">
+              <span class="p-emoji">🪚</span>
+              <div>
+                <h3>Smart-CNC</h3>
+                <p class="p-kind">Automation · used daily in production</p>
+              </div>
+            </div>
+            <p>From an AutoCAD drawing to ready-to-cut CNC files for a real wood workshop.</p>
+            <ul>
+              <li>Checks every shape matches the drawing exactly</li>
+              <li>Auto-nesting on 1220×2440 sheets to save wood</li>
+              <li>Splits big walls into numbered panels for assembly</li>
+              <li>Writes G-code, cut lists and a numbered PDF</li>
+            </ul>
+            <div class="tags"><span>Python</span><span>Shapely</span><span>AutoLISP</span><span>AutoCAD</span><span>G-code</span></div>
+            <span class="p-link private">🔒 Private</span>
+          </article>
+
+          <article class="project reveal">
+            <div class="p-head">
+              <span class="p-emoji">🤖</span>
+              <div>
+                <h3>MYBot</h3>
+                <p class="p-kind">Desktop app</p>
+              </div>
+            </div>
+            <p>Windows desktop automation client built as a full multi-project .NET solution.</p>
+            <ul>
+              <li>Custom WinForms UI library with themes</li>
+              <li>Network protocol engine, game-state model, map / navigation</li>
+              <li>xUnit tests and a one-file installer</li>
+            </ul>
+            <div class="tags"><span>C#</span><span>.NET 8</span><span>WinForms</span><span>xUnit</span></div>
+            <span class="p-link private">🔒 Private</span>
+          </article>
+
+          <article class="project reveal">
+            <div class="p-head">
+              <span class="p-emoji">🛡️</span>
+              <div>
+                <h3>TokenGuard</h3>
+                <p class="p-kind">Developer CLI</p>
+              </div>
+            </div>
+            <p>CLI that cuts AI coding-agent costs: project maps, rules sync, cache-hygiene checks and cost per task, for any language and any agent.</p>
+            <div class="tags"><span>Node.js</span><span>JavaScript</span></div>
+            <span class="p-link private">⏳ Coming soon</span>
+          </article>
+
+        </div>
+
+        <h3 class="more-title">More projects</h3>
+        <div class="grid grid-4">
+          <a class="card mini reveal" href="https://github.com/AlaaEldinTarek/Quran" target="_blank" rel="noopener">
+            <h4>📖 Quran</h4><p>Quran Mushaf reader app</p><div class="tags"><span>Flutter</span></div>
+          </a>
+          <a class="card mini reveal" href="https://github.com/AlaaEldinTarek/Waqty" target="_blank" rel="noopener">
+            <h4>🕰️ Waqty</h4><p>Prayer-time &amp; task app</p><div class="tags"><span>Flutter</span></div>
+          </a>
+          <a class="card mini reveal" href="https://al-coder.com" target="_blank" rel="noopener">
+            <h4>🌐 al-coder.com</h4><p>My site for programming content</p><div class="tags"><span>Web</span></div>
+          </a>
+          <a class="card mini reveal" href="https://github.com/AlaaEldinTarek/little-lemon" target="_blank" rel="noopener">
+            <h4>🍋 Little Lemon</h4><p>Restaurant web app (Meta course)</p><div class="tags"><span>React</span></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <div class="container">
+        <p class="eyebrow mono">03 · Skills</p>
+        <h2 class="title">Tech stack</h2>
+        <div class="skills">
+          <div class="skill-row reveal"><span class="skill-label">📱 Mobile</span><img loading="lazy" src="https://skillicons.dev/icons?i=flutter,dart,firebase,androidstudio" alt="Flutter, Dart, Firebase, Android Studio" /></div>
+          <div class="skill-row reveal"><span class="skill-label">🌐 Front-End</span><img loading="lazy" src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css" alt="React, Next.js, TypeScript, JavaScript, Tailwind, HTML, CSS" /></div>
+          <div class="skill-row reveal"><span class="skill-label">⚙️ Back-End &amp; AI</span><img loading="lazy" src="https://skillicons.dev/icons?i=py,fastapi,nodejs,supabase,docker" alt="Python, FastAPI, Node.js, Supabase, Docker" /></div>
+          <div class="skill-row reveal"><span class="skill-label">🖥️ Desktop</span><img loading="lazy" src="https://skillicons.dev/icons?i=cs,dotnet,visualstudio" alt="C#, .NET, Visual Studio" /></div>
+          <div class="skill-row reveal"><span class="skill-label">🧰 Tools</span><img loading="lazy" src="https://skillicons.dev/icons?i=git,github,vscode,figma" alt="Git, GitHub, VS Code, Figma" /></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="contact reveal">
+          <p class="eyebrow mono">04 · Contact</p>
+          <h2 class="title">Let's build something</h2>
+          <p class="sub">Open to freelance and collaboration on mobile, web and automation projects. I reply fast.</p>
+          <a class="btn btn-big" href="mailto:3laa.eldin.tarek@gmail.com">3laa.eldin.tarek@gmail.com</a>
+          <div class="contact-links">
+            <a href="https://www.linkedin.com/in/alaa-eldin-tarek/" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://api.whatsapp.com/message/4ZURPDIAURUBJ1" target="_blank" rel="noopener">WhatsApp</a>
+            <a href="https://t.me/+201002705300" target="_blank" rel="noopener">Telegram</a>
+            <a href="https://www.youtube.com/@al-coder" target="_blank" rel="noopener">YouTube</a>
+            <a href="https://www.instagram.com/alaaeldintarek/" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://www.facebook.com/Alaa.Elin.Tarek" target="_blank" rel="noopener">Facebook</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">© <span id="year"></span> Alaa Eldin Tarek · Made in Egypt 🇪🇬</div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
-
 </html>
